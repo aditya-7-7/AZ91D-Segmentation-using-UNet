@@ -1,0 +1,27 @@
+# Ignore virtual environment
+.venv310/
+env/
+.venv/
+
+# Ignore large output folders
+outputs/
+tensorboard/
+pred_masks_v2/
+pred_masks_v2_clean/
+pred_overlays_v2/
+pred_overlays_v2_clean/
+
+# Ignore dataset if not needed on GitHub
+data/
+
+# Ignore new sample images
+new_sample/
+
+# Ignore temporary + cache files
+*.tif
+*.png
+*.jpg
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.log
